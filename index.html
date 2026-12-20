@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#08090b">
-<link rel="icon" type="image/png" href="./alpha-fit-logo-lime.png">
+<link rel="icon" type="image/png" href="./alpha-fit-mark-lime.png">
 <meta name="description" content="Alpha Fit Nagpur — premium training, expert coaching and a stronger you. Explore training programmes and enquire about membership.">
 <link rel="canonical" href="https://itsalphafitstudio.github.io/alpha-fit/">
 <meta property="og:type" content="website">
@@ -172,19 +172,69 @@ footer,.preloader{background:#050608}
 @media(max-width:850px){.theme-toggle{width:100%;justify-content:flex-start;padding:12px}.theme-toggle-label strong{font-size:11px}}
 @media(min-width:851px) and (max-width:1250px){.navlinks{display:none;position:absolute;top:78px;left:0;width:100%;padding:25px;background:#101115;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line);z-index:60}.navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}}
 @media(max-width:560px){header .wrap{width:calc(100% - 32px)}}
+.brand-mark,.preloader-logo{border:0;border-radius:0;background:transparent}
+.trainer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.trainer-card{min-width:0;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column}
+.trainer-photo{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0b0e0b}
+.trainer-photo img{width:100%;height:100%;display:block;object-fit:cover}
+.trainer-badge{position:absolute;left:12px;bottom:12px;padding:8px 10px;background:var(--accent);color:#101115;font-size:8px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase}
+.trainer-content{display:flex;flex:1;flex-direction:column;padding:22px}
+.trainer-content h3{font-size:30px;margin:9px 0}
+.trainer-role,.trainer-meta,.trainer-note{font-size:11px;color:var(--muted);line-height:1.7}
+.trainer-content .trainer-role{color:var(--accent);font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.trainer-content h4{font:800 10px var(--body);letter-spacing:1.2px;margin:18px 0 10px;text-transform:uppercase}
+.trainer-service-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0;margin:0;list-style:none}
+.trainer-service-list li{font-size:10px;line-height:1.5;color:#d0d5cc}
+.trainer-service-list li:before{content:"+";color:var(--accent);font-weight:900;margin-right:6px}
+.trainer-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:18px}
+.trainer-actions a{font-size:9px;font-weight:900;letter-spacing:.7px;text-transform:uppercase;border:1px solid var(--line);padding:10px 11px}
+.trainer-actions a:hover,.trainer-actions a:focus-visible{border-color:var(--accent);color:var(--accent)}
+.sample-label{display:inline-block;margin:0 0 12px;color:var(--accent);font-size:9px;font-weight:900;letter-spacing:1.3px;text-transform:uppercase}
+.pt-section{background:#151a15}
+.pt-banner{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;align-items:start}
+.pt-poster{margin:0}
+.pt-poster img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.pt-poster figcaption{font-size:9px;line-height:1.6;color:var(--muted);margin-top:9px}
+.pt-package-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+.pt-package{display:flex;flex-direction:column;min-width:0;min-height:235px;padding:24px;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--accent)}
+.pt-package .tag{font-size:9px;color:var(--accent);font-weight:900;letter-spacing:1.5px;text-transform:uppercase}
+.pt-package h3{font-size:30px;margin:15px 0 7px}
+.pt-package .price{font:800 32px var(--display);color:var(--white)}
+.pt-package p{font-size:10px;line-height:1.7;color:var(--muted);margin:10px 0 18px}
+.pt-package .btn{width:100%;margin-top:auto}
+.pt-terms{font-size:10px;line-height:1.7;color:var(--muted);margin:18px 0 0}
+.transformation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
+.transformation-photo{margin:0;position:relative;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+.transformation-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%}
+.transformation-photo figcaption{padding:12px 14px;color:var(--white);font-size:10px;letter-spacing:.8px;text-transform:uppercase}
+.transformation-note{margin-top:18px;padding:16px 18px;border-left:3px solid var(--accent);background:var(--panel);color:var(--muted);font-size:11px;line-height:1.8}
+.gallery-grid{grid-template-columns:1.3fr .8fr .8fr;grid-auto-rows:220px;gap:12px}
+.gallery-card{aspect-ratio:auto}
+.gallery-card:first-child{grid-row:span 2}
+.gallery-card .gallery-caption{position:absolute;right:11px;bottom:11px;left:11px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 12px;background:rgba(16,17,15,.84);color:#fff;font-size:9px;letter-spacing:.08em;text-align:left;text-transform:uppercase}
+.gallery-card .gallery-caption i{color:var(--accent);font-style:normal}
+.float-wa{display:grid;place-items:center;width:60px;height:60px;padding:0;border-radius:50%;background:#25d366;color:#fff;animation:whatsappPulse 3.5s ease-in-out infinite}
+.float-wa svg{display:block;width:30px;height:30px;fill:currentColor}
+.float-wa:hover{background:#20bd5a;color:#fff;transform:translateY(-4px)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@keyframes whatsappPulse{0%,100%{box-shadow:0 8px 30px #0008,0 0 0 0 rgba(37,211,102,.24)}50%{box-shadow:0 8px 30px #0008,0 0 0 10px rgba(37,211,102,0)}}
+@media(max-width:850px){.trainer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pt-banner{grid-template-columns:minmax(0,1fr) 220px;gap:25px}.pt-package-grid{grid-template-columns:1fr}.pt-package{min-height:0}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:165px}.gallery-card:first-child{grid-row:span 2}}
+@media(max-width:850px){.footer-row{flex-direction:column;align-items:flex-start}.footer-links{flex-wrap:wrap}}
+@media(max-width:560px){.trainer-grid,.pt-banner,.pt-package-grid,.transformation-grid{grid-template-columns:1fr}.pt-poster{max-width:300px}.gallery-grid{grid-template-columns:1fr;grid-auto-rows:230px}.gallery-card:first-child{grid-row:span 1}.trainer-content{padding:18px}}
+@media(prefers-reduced-motion:reduce){.float-wa{animation:none!important}}
 
 </style>
 </head>
 <body class="is-loading">
 <div class="preloader" id="preloader" aria-label="Loading Alpha Fit">
   <div class="preloader-inner">
-    <img class="preloader-logo" data-logo src="./alpha-fit-logo-lime.png" alt="Alpha Fit logo" width="112" height="112">
+    <img class="preloader-logo" data-mark src="./alpha-fit-mark-lime.png" alt="Alpha Fit emblem" width="112" height="112">
     <div class="preloader-sub">TRAIN BEYOND LIMITS</div>
     <div class="preloader-line"></div>
   </div>
 </div>
 <header id="header"><div class="wrap nav">
-<a class="brand" data-gym-brand href="#home"><img class="brand-mark" data-logo src="./alpha-fit-logo-lime.png" alt="Alpha Fit logo" width="68" height="68"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a>
+<a class="brand" data-gym-brand href="#home"><img class="brand-mark" data-logo src="./alpha-fit-logo-lime-cutout.png" alt="Alpha Fit logo" width="68" height="68"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a>
 <nav class="navlinks" id="navlinks"><a href="#about">Our story</a><a href="#programs">Training</a><a href="#facilities">Facilities</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to performance orange accent" aria-pressed="false"><span class="theme-toggle-swatch" aria-hidden="true"></span><span class="theme-toggle-label"><small>Accent colour</small><strong id="themeToggleLabel">Electric Lime</strong></span><span class="theme-toggle-switch" aria-hidden="true">↔</span></button></nav>
 <a class="btn" href="#contact">Start your journey <span class="arrow">↗</span></a><button class="menu" id="menu" aria-label="Toggle menu">☰</button>
 </div></header>
@@ -219,7 +269,7 @@ footer,.preloader{background:#050608}
 <div class="reveal"><div class="eyebrow">More than the workout</div><h2>SPACE TO<br><em>LEVEL UP.</em></h2><p class="section-intro">The right environment makes showing up easier. Alpha Fit combines training facilities with thoughtful amenities for your workout and post-workout routine.</p>
 <div class="amenity-list"><div class="amenity-row"><div class="ico">↗</div><div><strong>Quality training equipment</strong><small>Tools for strength, cardio and functional workouts.</small></div></div><div class="amenity-row"><div class="ico">◎</div><div><strong>Steam bath</strong><small>A place to unwind and relax after training.</small></div></div><div class="amenity-row"><div class="ico">◇</div><div><strong>Shower room</strong><small>Freshen up after your session.</small></div></div><div class="amenity-row"><div class="ico">✳</div><div><strong>Expert trainer support</strong><small>Guidance to help you train safely and effectively.</small></div></div></div></div>
 </div></section>
-<section id="coaches"><div class="wrap"><div class="eyebrow">Training support</div><h2>GUIDANCE FOR<br><em>YOUR NEXT GOAL.</em></h2><p class="section-intro">Individual coach names, photos and certifications were not included in the supplied Alpha Fit page. Contact the gym to ask about the current coaching team and available support.</p><div class="profile-note"><strong>Coach profiles to be confirmed</strong>Trainer details will be added when Alpha Fit provides approved names, specialisations and credentials.</div></div></section>
+<section id="coaches"><div class="wrap"><div class="eyebrow">Training support</div><h2>GUIDANCE FOR<br><em>YOUR NEXT GOAL.</em></h2><p class="section-intro">Meet Master Trainer Harish Gulhane, named in the supplied Alpha Fit promotion. Other profiles are clearly marked samples until the gym confirms its coaching team and credentials.</p><div class="trainer-grid" id="trainerGrid"></div><p class="trainer-note">The Instagram handle shown here comes from the supplied trainer poster; confirm the account and current contact details with Alpha Fit.</p></div></section>
 <section class="membership" id="membership"><div class="wrap">
 <div class="eyebrow">Make the commitment</div><h2>YOUR NEXT CHAPTER<br><em>STARTS HERE.</em></h2><p class="section-intro">Choose the way you want to train. Tell us what you're looking for and our team can help you explore current membership options and personal training plans.</p>
 <div class="plans">
@@ -227,6 +277,17 @@ footer,.preloader{background:#050608}
 <div class="plan featured"><span class="tag">PERSONALISED PROGRESS</span><h3>Personal Training</h3><p>Get focused attention and a training approach shaped around your goals.</p><ul><li>One-to-one coaching enquiry</li><li>Goal-based training guidance</li><li>Technique & form support</li></ul><a class="btn" href="#contact" data-plan="Personal Training">Enquire now <span class="arrow">↗</span></a></div>
 <div class="plan"><span class="tag">FUEL YOUR GOALS</span><h3>Nutrition Plan</h3><p>Pair your training with nutrition guidance to support sustainable progress.</p><ul><li>Personalised diet plan enquiry</li><li>Weight goal support</li><li>Recovery & performance focus</li></ul><a class="btn" href="#contact" data-plan="Nutrition Plan">Enquire now <span class="arrow">↗</span></a></div>
 </div><p class="membership-note">Membership durations, inclusions and fees are confirmed directly by Alpha Fit. Contact the team for current offers and availability.</p>
+</div></section>
+<section class="pt-section" id="personal-training"><div class="wrap">
+<div class="pt-banner"><div><div class="eyebrow">One-to-one coaching</div><h2>PERSONAL<br><em>TRAINING.</em></h2><p class="section-intro">Choose a session package and ask Master Trainer Harish Gulhane about customized workouts, nutrition guidance, strength, mobility and weight-goal support.</p><p class="section-intro">The prices below are transcribed from the poster supplied for this page. Contact Alpha Fit to confirm current availability, session validity and terms.</p></div><figure class="pt-poster"><img id="ptPosterImage" src="./alpha-fit-personal-training-poster.webp" alt="" width="768" height="995" loading="lazy" decoding="async"><figcaption>Original personal-training promotion supplied for this website.</figcaption></figure></div>
+<div class="pt-package-grid" id="ptPackageGrid"></div>
+<p class="pt-terms">Package amounts and session counts reflect the supplied promotion only. No package duration or expiry was stated; confirm all current details before purchase.</p>
+</div></section>
+<section id="transformations"><div class="wrap">
+<div class="eyebrow">Supplied campaign photos</div><h2>PROGRESS IS<br><em>PERSONAL.</em></h2><p class="section-intro">The supplied Master Trainer poster includes these two physique photos. It does not label them as before-and-after, establish a timeline, or provide measurements, so they are presented only as campaign photos—not as a verified member transformation.</p>
+<div class="transformation-grid" id="transformationGrid"></div>
+<p class="transformation-note">The poster’s “100% results” line is promotional copy, not a guarantee. Individual outcomes vary. It also invites visitors to “Transform Your Body, Transform Your Life!”</p>
+<a class="btn" data-whatsapp data-message="Hi Alpha Fit, I would like to book the free consultation advertised for Master Trainer Harish Gulhane." href="https://wa.me/919527954803" target="_blank" rel="noopener noreferrer">Book a free consultation <span class="arrow">↗</span></a>
 </div></section>
 <section><div class="wrap story">
 <div class="reveal"><div class="eyebrow">The Alpha Fit mindset</div><h2>PROGRESS IS<br><em>PERSONAL.</em></h2><p class="section-intro">Every fitness journey starts somewhere. What matters is having the right support, a plan you can follow and a place that makes you want to come back.</p><a class="btn ghost" href="#contact">Take the first step <span class="arrow">↗</span></a></div>
@@ -247,8 +308,8 @@ footer,.preloader{background:#050608}
 </form>
 </div></section>
 </main>
-<footer><div class="wrap footer-row"><a class="brand" data-gym-brand href="#home"><img class="brand-mark" data-logo src="./alpha-fit-logo-lime.png" alt="Alpha Fit logo" width="82" height="82"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a><div class="footer-links"><a href="#about">About</a><a href="#programs">Training</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a data-social="instagram" href="#contact" hidden>Instagram ↗</a></div><div class="copyright">© <span id="year"></span> Alpha Fit Nagpur</div></div></footer>
-<a class="float-wa" data-whatsapp data-message="Hi Alpha Fit, I'm interested in your gym." href="https://wa.me/919527954803?text=Hi%20Alpha%20Fit%2C%20I%27m%20interested%20in%20your%20gym." target="_blank" rel="noopener noreferrer">☏ &nbsp; WHATSAPP US</a>
+<footer><div class="wrap footer-row"><a class="brand" data-gym-brand href="#home"><img class="brand-mark" data-logo src="./alpha-fit-logo-lime-cutout.png" alt="Alpha Fit logo" width="82" height="82"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a><div class="footer-links"><a href="#about">About</a><a href="#programs">Training</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#personal-training">PT packages</a><a href="#transformations">Transformation</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a data-social="instagram" href="#contact" hidden>Instagram ↗</a></div><div class="copyright">© <span id="year"></span> Alpha Fit Nagpur</div></div></footer>
+<a class="float-wa" data-whatsapp data-message="Hi Alpha Fit, I'm interested in your gym." href="https://wa.me/919527954803" target="_blank" rel="noopener noreferrer" aria-label="Chat with Alpha Fit on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.25a9.72 9.72 0 0 0-8.37 14.66L2.3 21.7l4.91-1.29A9.74 9.74 0 1 0 12 2.25Zm0 17.7a7.9 7.9 0 0 1-4.03-1.1l-.29-.17-2.91.77.78-2.84-.19-.3A7.94 7.94 0 1 1 12 19.95Zm4.36-5.95c-.24-.12-1.43-.71-1.65-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.02-.37.1-.49.1-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.83-.84 2.02s.86 2.34.98 2.5c.12.16 1.69 2.58 4.09 3.62.57.25 1.01.4 1.35.51.57.18 1.09.16 1.5.1.46-.07 1.43-.59 1.63-1.15.2-.56.2-1.04.14-1.15-.06-.1-.22-.16-.46-.28Z"/></svg><span class="sr-only">WhatsApp</span></a>
 <a class="back-top" href="#home" aria-label="Back to top">↑</a>
 <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Fitness photo viewer" hidden><div><button class="gallery-lightbox-close" type="button" aria-label="Close image viewer">Close ✕</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div></div>
 <script>
@@ -256,8 +317,12 @@ const GYM_CONFIG = Object.freeze({
   name: "Alpha Fit",
   tagline: "Train Beyond Limits",
   logo: {
-    lime: "./alpha-fit-logo-lime.png",
-    orange: "./alpha-fit-logo-orange.png"
+    lime: "./alpha-fit-logo-lime-cutout.png",
+    orange: "./alpha-fit-logo-orange-cutout.png"
+  },
+  mark: {
+    lime: "./alpha-fit-mark-lime.png",
+    orange: "./alpha-fit-mark-orange.png"
   },
   phone: "+919527954803",
   phoneDisplay: "+91 95279 54803",
@@ -276,20 +341,76 @@ const GYM_CONFIG = Object.freeze({
     { name: "Personal Training", interest: "Personal Training" },
     { name: "Nutrition Plan", interest: "Nutrition Plan" }
   ],
+  personalTrainingPoster: {
+    src: "./alpha-fit-personal-training-poster.webp",
+    alt: "Alpha Fit personal training poster supplied by the user, listing 30 sessions for 15000 rupees, 24 sessions for 12000 rupees, and 20 sessions for 10000 rupees."
+  },
+  personalTrainingPackages: [
+    { sessions: 30, price: 15000 },
+    { sessions: 24, price: 12000 },
+    { sessions: 20, price: 10000 }
+  ],
   facilities: ["Quality training equipment", "Steam bath", "Shower room", "Trainer support"],
   programs: ["Cardio Training", "Strength Training", "CrossFit", "Boxing", "Personal Training", "Nutrition & Fat Loss"],
-  trainers: [],
+  trainers: [
+    {
+      name: "Harish Gulhane",
+      role: "Master Trainer (as listed in supplied poster)",
+      image: "./alpha-fit-harish-profile.webp",
+      imageAlt: "Trainer photo cropped from the supplied Alpha Fit promotional poster.",
+      isSample: false,
+      services: ["Customized workout plans", "Nutrition guidance", "One-on-one sessions", "Weight loss / fat loss", "Strength training", "Mobility / flexibility"],
+      experience: "Not provided in source poster",
+      certifications: "Not provided in source poster",
+      phone: "+919527954803",
+      phoneDisplay: "+91 95279 54803",
+      instagramHandle: "@harishgulhane1999",
+      instagramUrl: "https://www.instagram.com/harishgulhane1999/"
+    },
+    {
+      name: "Sample Strength Coach",
+      role: "Sample trainer profile",
+      image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=80",
+      imageAlt: "Illustrative stock fitness photo; not an Alpha Fit trainer.",
+      isSample: true,
+      services: ["Strength training", "Form coaching"],
+      experience: "Placeholder — confirm with Alpha Fit",
+      certifications: "Placeholder — confirm with Alpha Fit"
+    },
+    {
+      name: "Sample Conditioning Coach",
+      role: "Sample trainer profile",
+      image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80",
+      imageAlt: "Illustrative stock fitness photo; not an Alpha Fit trainer.",
+      isSample: true,
+      services: ["Conditioning", "Mobility"],
+      experience: "Placeholder — confirm with Alpha Fit",
+      certifications: "Placeholder — confirm with Alpha Fit"
+    }
+  ],
+  transformationPhotos: [
+    {
+      src: "./alpha-fit-progress-photo-1.webp",
+      alt: "First physique photo cropped from the supplied Alpha Fit trainer poster; the source does not label it as before or after.",
+      caption: "Supplied campaign photo 01"
+    },
+    {
+      src: "./alpha-fit-progress-photo-2.webp",
+      alt: "Second physique photo cropped from the supplied Alpha Fit trainer poster; the source does not label it as before or after.",
+      caption: "Supplied campaign photo 02"
+    }
+  ],
   testimonials: [{
     text: "The trainers are knowledgeable and supportive, the facility is top-notch, and the atmosphere is motivating.",
     attribution: "Member feedback featured in the supplied Alpha Fit website"
   }],
   galleryImages: [
-    { src: "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1000&q=85", alt: "Illustrative athlete training photo" },
-    { src: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80", alt: "Illustrative cardio workout photo" },
-    { src: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80", alt: "Illustrative strength training photo" },
-    { src: "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80", alt: "Illustrative functional fitness photo" },
-    { src: "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80", alt: "Illustrative boxing training photo" },
-    { src: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80", alt: "Illustrative personal training photo" }
+    { src: "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1000&q=85", alt: "Illustrative athlete training photo", title: "Illustrative training environment" },
+    { src: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80", alt: "Illustrative cardio workout photo", title: "Illustrative cardio training" },
+    { src: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80", alt: "Illustrative strength training photo", title: "Illustrative strength session" },
+    { src: "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80", alt: "Illustrative functional fitness photo", title: "Illustrative functional fitness" },
+    { src: "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80", alt: "Illustrative boxing training photo", title: "Illustrative boxing training" },
+    { src: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80", alt: "Illustrative personal training photo", title: "Illustrative personal training" }
   ],
   canonicalUrl: "https://itsalphafitstudio.github.io/alpha-fit/"
 });
@@ -299,7 +420,8 @@ const setAccentTheme = theme => {
   const isOrange = accent === "orange";
   document.documentElement.dataset.accent = accent;
   document.querySelectorAll("[data-logo]").forEach(image => { image.src = GYM_CONFIG.logo[accent]; });
-  document.querySelector('link[rel="icon"]').href = GYM_CONFIG.logo[accent];
+  document.querySelectorAll("[data-mark]").forEach(image => { image.src = GYM_CONFIG.mark[accent]; });
+  document.querySelector('link[rel="icon"]').href = GYM_CONFIG.mark[accent];
   themeToggle.setAttribute("aria-pressed", String(isOrange));
   themeToggle.setAttribute("aria-label", `Switch to ${isOrange ? "electric lime" : "performance orange"} accent`);
   document.getElementById("themeToggleLabel").textContent = isOrange ? "Performance Orange" : "Electric Lime";
@@ -322,9 +444,98 @@ document.querySelector('link[rel="canonical"]').href = GYM_CONFIG.canonicalUrl;
 document.querySelector('meta[property="og:url"]').content = GYM_CONFIG.canonicalUrl;
 document.querySelector("[data-maps-link]").href = GYM_CONFIG.googleMapsUrl;
 document.querySelector(".map-frame iframe").src = GYM_CONFIG.mapEmbedUrl;
+const ptPosterImage = document.getElementById("ptPosterImage");
+ptPosterImage.src = GYM_CONFIG.personalTrainingPoster.src;
+ptPosterImage.alt = GYM_CONFIG.personalTrainingPoster.alt;
 document.querySelectorAll("[data-whatsapp]").forEach(link => {
   const message = link.dataset.message;
   link.href = `https://wa.me/${GYM_CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
+});
+const createTextElement = (tag, className, text) => {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  element.textContent = text;
+  return element;
+};
+const trainerGrid = document.getElementById("trainerGrid");
+GYM_CONFIG.trainers.forEach(trainer => {
+  const card = document.createElement("article");
+  card.className = "trainer-card";
+  const photo = document.createElement("div");
+  photo.className = "trainer-photo";
+  const image = document.createElement("img");
+  image.src = trainer.image;
+  image.alt = trainer.imageAlt;
+  image.loading = "lazy";
+  image.decoding = "async";
+  const badge = createTextElement("span", "trainer-badge", trainer.isSample ? "Sample profile · replace details" : "Supplied trainer profile");
+  photo.append(image, badge);
+  const content = document.createElement("div");
+  content.className = "trainer-content";
+  if (trainer.isSample) content.append(createTextElement("span", "sample-label", "Sample profile — not a confirmed trainer"));
+  content.append(createTextElement("p", "trainer-role", trainer.role));
+  const heading = createTextElement("h3", "", trainer.name);
+  content.append(heading);
+  if (trainer.isSample) {
+    content.append(createTextElement("p", "trainer-meta", "Placeholder profile only. Replace with an approved name, photo, specialisation and credentials."));
+  } else {
+    content.append(createTextElement("p", "trainer-meta", "Profile and listed services are transcribed from the supplied Alpha Fit trainer poster."));
+  }
+  content.append(createTextElement("h4", "", trainer.isSample ? "Sample focus areas" : "Services listed on the poster"));
+  const serviceList = document.createElement("ul");
+  serviceList.className = "trainer-service-list";
+  trainer.services.forEach(service => serviceList.append(createTextElement("li", "", service)));
+  content.append(serviceList);
+  content.append(createTextElement("p", "trainer-meta", `Experience: ${trainer.experience}`));
+  content.append(createTextElement("p", "trainer-meta", `Certifications: ${trainer.certifications}`));
+  if (!trainer.isSample) {
+    const actions = document.createElement("div");
+    actions.className = "trainer-actions";
+    const callLink = createTextElement("a", "", "Call");
+    callLink.href = `tel:${trainer.phone}`;
+    callLink.setAttribute("aria-label", `Call Master Trainer Harish Gulhane at ${trainer.phoneDisplay}`);
+    const whatsappLink = createTextElement("a", "", "WhatsApp");
+    whatsappLink.href = `https://wa.me/${GYM_CONFIG.whatsapp}?text=${encodeURIComponent("Hi Alpha Fit, I would like to ask about personal training with Harish Gulhane.")}`;
+    whatsappLink.target = "_blank";
+    whatsappLink.rel = "noopener noreferrer";
+    const instagramLink = createTextElement("a", "", trainer.instagramHandle);
+    instagramLink.href = trainer.instagramUrl;
+    instagramLink.target = "_blank";
+    instagramLink.rel = "noopener noreferrer";
+    actions.append(callLink, whatsappLink, instagramLink);
+    content.append(actions);
+  }
+  card.append(photo, content);
+  trainerGrid.append(card);
+});
+const ptPackageGrid = document.getElementById("ptPackageGrid");
+GYM_CONFIG.personalTrainingPackages.forEach(plan => {
+  const card = document.createElement("article");
+  card.className = "pt-package";
+  const amount = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 }).format(plan.price);
+  card.append(createTextElement("span", "tag", "Personal training"));
+  card.append(createTextElement("h3", "", `${plan.sessions} sessions`));
+  card.append(createTextElement("strong", "price", `₹${amount}`));
+  card.append(createTextElement("p", "", "Package price shown on the supplied promotion. Confirm current availability and terms."));
+  const message = `Hi Alpha Fit, I would like to enquire about the ${plan.sessions}-session personal training package at ₹${amount} shown on the supplied poster. Please confirm current availability, session validity and terms.`;
+  const link = createTextElement("a", "btn", "Ask on WhatsApp");
+  link.href = `https://wa.me/${GYM_CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  card.append(link);
+  ptPackageGrid.append(card);
+});
+const transformationGrid = document.getElementById("transformationGrid");
+GYM_CONFIG.transformationPhotos.forEach(photo => {
+  const figure = document.createElement("figure");
+  figure.className = "transformation-photo";
+  const image = document.createElement("img");
+  image.src = photo.src;
+  image.alt = photo.alt;
+  image.loading = "lazy";
+  image.decoding = "async";
+  figure.append(image, createTextElement("figcaption", "", photo.caption));
+  transformationGrid.append(figure);
 });
 document.querySelectorAll("[data-social]").forEach(link => {
   const url = GYM_CONFIG.socialLinks[link.dataset.social];
@@ -345,18 +556,24 @@ GYM_CONFIG.galleryImages.forEach(image => {
   const button = document.createElement("button");
   button.className = "gallery-card";
   button.type = "button";
-  button.setAttribute("aria-label", `View illustrative photo: ${image.alt}`);
+  button.setAttribute("aria-label", `View gallery photo: ${image.title}`);
   const img = document.createElement("img");
   img.src = image.src;
   img.alt = image.alt;
   img.loading = "lazy";
   img.decoding = "async";
-  button.append(img);
+  const caption = document.createElement("span");
+  caption.className = "gallery-caption";
+  const captionTitle = createTextElement("span", "", image.title);
+  const captionIcon = createTextElement("i", "", "↗");
+  captionIcon.setAttribute("aria-hidden", "true");
+  caption.append(captionTitle, captionIcon);
+  button.append(img, caption);
   button.addEventListener("click", () => {
     galleryOpener = button;
     lightboxImage.src = image.src;
     lightboxImage.alt = image.alt;
-    lightboxCaption.textContent = image.alt;
+    lightboxCaption.textContent = image.title;
     lightbox.hidden = false;
     lightboxClose.focus();
   });
