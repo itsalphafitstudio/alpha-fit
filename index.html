@@ -94,6 +94,22 @@ section{position:relative}
 @media(prefers-reduced-motion:reduce){.preloader{display:none!important}body.is-loading{overflow:auto}.hero:before,.hero-content>*{animation:none!important}.float-wa{animation:none!important}*{scroll-behavior:auto!important}}
 @media(max-width:850px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
 .contact-grid>*{min-width:0}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gallery-card{position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:1px solid var(--line);background:var(--panel);overflow:hidden;cursor:pointer}
+.gallery-card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--motion-ease),opacity .3s}
+.gallery-card:hover img,.gallery-card:focus-visible img{transform:scale(1.05);opacity:.78}
+.gallery-lightbox{position:fixed;inset:0;z-index:200;background:rgba(5,7,5,.94);display:grid;place-items:center;padding:24px}
+.gallery-lightbox[hidden]{display:none}
+.gallery-lightbox img{display:block;max-width:min(100%,1000px);max-height:80vh;object-fit:contain}
+.gallery-lightbox p{margin:12px 0 0;color:var(--white);text-align:center;font-size:12px}
+.gallery-lightbox-close{position:absolute;top:18px;right:20px;border:1px solid var(--line);background:var(--panel);color:var(--white);padding:10px 14px;cursor:pointer}
+.profile-note,.reviews-note{border:1px solid var(--line);background:var(--panel);padding:28px;max-width:760px;color:var(--muted);font-size:14px;line-height:1.8}
+.profile-note strong,.reviews-note strong{display:block;color:var(--white);font:700 26px var(--display);margin-bottom:10px}
+.back-top{position:fixed;left:22px;bottom:22px;z-index:60;width:44px;height:44px;display:grid;place-items:center;background:var(--panel2);border:1px solid var(--line);color:var(--lime);font-size:20px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.25s}
+.back-top.visible{opacity:1;visibility:visible;transform:none}
+@media(min-width:851px) and (max-width:1050px){.navlinks{display:none;position:absolute;top:78px;left:0;width:100%;padding:25px;background:#111710;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}}
+@media(max-width:850px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.back-top{left:12px;bottom:12px}}
+@media(max-width:560px){.gallery-grid{grid-template-columns:1fr}}
 
 </style>
 </head>
@@ -107,7 +123,7 @@ section{position:relative}
 </div>
 <header id="header"><div class="wrap nav">
 <a class="brand" data-gym-brand href="#home">ALPHA<span>FIT</span><small>TRAIN BEYOND LIMITS</small></a>
-<nav class="navlinks" id="navlinks"><a href="#about">Our story</a><a href="#programs">Training</a><a href="#facilities">Facilities</a><a href="#membership">Membership</a><a href="#contact">Contact</a></nav>
+<nav class="navlinks" id="navlinks"><a href="#about">Our story</a><a href="#programs">Training</a><a href="#facilities">Facilities</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
 <a class="btn" href="#contact">Start your journey <span class="arrow">↗</span></a><button class="menu" id="menu" aria-label="Toggle menu">☰</button>
 </div></header>
 <main>
@@ -120,27 +136,28 @@ section{position:relative}
 </div><div class="scroll-cue">Scroll to explore ↓</div></section>
 <div class="ticker"><div class="ticker-track"><span>Train with purpose</span><b>✳</b><span>Stronger every day</span><b>✳</b><span>Find your edge</span><b>✳</b><span>Train with purpose</span><b>✳</b><span>Stronger every day</span><b>✳</b><span>Find your edge</span><b>✳</b></div></div>
 <section id="about"><div class="wrap about-grid">
-<div class="about-visual reveal"><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1000&q=85" loading="lazy" decoding="async" alt="Athlete training in a gym"><div class="vertical-tag">YOUR FITNESS. YOUR WAY.</div></div>
+<div class="about-visual reveal"><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1000&q=85" loading="lazy" decoding="async" alt="Illustrative stock photo of an athlete training"><div class="vertical-tag">YOUR FITNESS. YOUR WAY.</div></div>
 <div class="about-copy reveal"><div class="eyebrow">Welcome to Alpha Fit</div><h2>YOUR GOALS.<br><em>OUR ENERGY.</em></h2><p>Alpha Fit is a fitness destination in the heart of Nagpur, built around expert guidance, quality equipment and a community that keeps you moving forward. Whether you're starting fresh or chasing a new personal best, find the coaching and training environment to help you get there.</p><p>From strength and cardio to focused personal training, we bring together the essentials for a complete fitness journey — with recovery amenities to help you recharge after every session.</p>
 <div class="ticks"><div><b>✳</b> Certified trainers</div><div><b>✳</b> Modern equipment</div><div><b>✳</b> Personalised coaching</div><div><b>✳</b> Supportive community</div></div><a class="btn ghost" href="#contact">Meet your next goal <span class="arrow">↗</span></a></div>
 </div></section>
 <section class="programs" id="programs"><div class="wrap">
 <div class="section-head"><div class="reveal"><div class="eyebrow">Find your training style</div><h2>TRAIN FOR<br><em>WHAT'S NEXT.</em></h2><p class="section-intro">Different goals need different approaches. Explore our training options and find the programme that fits the way you want to move.</p></div><a class="btn ghost" href="#contact">Ask about programmes <span class="arrow">↗</span></a></div>
 <div class="program-grid">
-<article class="program reveal"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Cardio workout"><span class="num">01 / ENDURANCE</span><h3>Cardio Training</h3><p>Build stamina, support heart health and bring more energy to every day.</p></article>
-<article class="program reveal"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Strength training"><span class="num">02 / POWER</span><h3>Strength Training</h3><p>Build lean muscle, develop strength and work towards a stronger physique.</p></article>
-<article class="program reveal"><img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Functional fitness"><span class="num">03 / PERFORMANCE</span><h3>CrossFit</h3><p>Functional movements and varied workouts to develop all-round fitness.</p></article>
-<article class="program reveal"><img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Boxing training"><span class="num">04 / FOCUS</span><h3>Boxing</h3><p>Improve coordination, agility and resilience while learning boxing skills.</p></article>
-<article class="program reveal"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Personal training"><span class="num">05 / ONE-TO-ONE</span><h3>Personal Training</h3><p>Individual coaching, form guidance and a plan shaped around your goals.</p></article>
-<article class="program reveal"><img src="https://images.unsplash.com/photo-1494597564530-871f2b93ac55?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Healthy nutrition"><span class="num">06 / NOURISH</span><h3>Nutrition & Fat Loss</h3><p>Personalised nutrition guidance to support weight goals and recovery.</p></article>
+<article class="program reveal"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Illustrative stock photo of cardio training"><span class="num">01 / ENDURANCE</span><h3>Cardio Training</h3><p>Build stamina, support heart health and bring more energy to every day.</p></article>
+<article class="program reveal"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Illustrative stock photo of strength training"><span class="num">02 / POWER</span><h3>Strength Training</h3><p>Build lean muscle, develop strength and work towards a stronger physique.</p></article>
+<article class="program reveal"><img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Illustrative stock photo of functional fitness"><span class="num">03 / PERFORMANCE</span><h3>CrossFit</h3><p>Functional movements and varied workouts to develop all-round fitness.</p></article>
+<article class="program reveal"><img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Illustrative stock photo of boxing training"><span class="num">04 / FOCUS</span><h3>Boxing</h3><p>Improve coordination, agility and resilience while learning boxing skills.</p></article>
+<article class="program reveal"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Illustrative stock photo of personal training"><span class="num">05 / ONE-TO-ONE</span><h3>Personal Training</h3><p>Individual coaching, form guidance and a plan shaped around your goals.</p></article>
+<article class="program reveal"><img src="https://images.unsplash.com/photo-1494597564530-871f2b93ac55?auto=format&fit=crop&w=800&q=80" loading="lazy" decoding="async" alt="Illustrative stock photo of healthy food"><span class="num">06 / NOURISH</span><h3>Nutrition & Fat Loss</h3><p>Personalised nutrition guidance to support weight goals and recovery.</p></article>
 </div>
 <div class="feature-band reveal"><div class="feature"><strong>01:01</strong><span>Personal attention</span></div><div class="feature"><strong>MOVE</strong><span>Train your way</span></div><div class="feature"><strong>GROW</strong><span>Progress with purpose</span></div><div class="feature"><strong>RESET</strong><span>Recover & recharge</span></div></div>
 </div></section>
 <section id="facilities"><div class="wrap amenities-grid">
-<div class="amenity-photo reveal"><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1100&q=85" loading="lazy" decoding="async" alt="Modern gym training floor"><div class="amenity-note"><strong>THE FULL<br>EXPERIENCE.</strong><span>Train hard. Recover well. Repeat.</span></div></div>
+<div class="amenity-photo reveal"><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1100&q=85" loading="lazy" decoding="async" alt="Illustrative stock photo of a gym training floor"><div class="amenity-note"><strong>THE FULL<br>EXPERIENCE.</strong><span>Train hard. Recover well. Repeat.</span></div></div>
 <div class="reveal"><div class="eyebrow">More than the workout</div><h2>SPACE TO<br><em>LEVEL UP.</em></h2><p class="section-intro">The right environment makes showing up easier. Alpha Fit combines training facilities with thoughtful amenities for your workout and post-workout routine.</p>
 <div class="amenity-list"><div class="amenity-row"><div class="ico">↗</div><div><strong>Quality training equipment</strong><small>Tools for strength, cardio and functional workouts.</small></div></div><div class="amenity-row"><div class="ico">◎</div><div><strong>Steam bath</strong><small>A place to unwind and relax after training.</small></div></div><div class="amenity-row"><div class="ico">◇</div><div><strong>Shower room</strong><small>Freshen up after your session.</small></div></div><div class="amenity-row"><div class="ico">✳</div><div><strong>Expert trainer support</strong><small>Guidance to help you train safely and effectively.</small></div></div></div></div>
 </div></section>
+<section id="coaches"><div class="wrap"><div class="eyebrow">Training support</div><h2>GUIDANCE FOR<br><em>YOUR NEXT GOAL.</em></h2><p class="section-intro">Individual coach names, photos and certifications were not included in the supplied Alpha Fit page. Contact the gym to ask about the current coaching team and available support.</p><div class="profile-note"><strong>Coach profiles to be confirmed</strong>Trainer details will be added when Alpha Fit provides approved names, specialisations and credentials.</div></div></section>
 <section class="membership" id="membership"><div class="wrap">
 <div class="eyebrow">Make the commitment</div><h2>YOUR NEXT CHAPTER<br><em>STARTS HERE.</em></h2><p class="section-intro">Choose the way you want to train. Tell us what you're looking for and our team can help you explore current membership options and personal training plans.</p>
 <div class="plans">
@@ -151,8 +168,10 @@ section{position:relative}
 </div></section>
 <section><div class="wrap story">
 <div class="reveal"><div class="eyebrow">The Alpha Fit mindset</div><h2>PROGRESS IS<br><em>PERSONAL.</em></h2><p class="section-intro">Every fitness journey starts somewhere. What matters is having the right support, a plan you can follow and a place that makes you want to come back.</p><a class="btn ghost" href="#contact">Take the first step <span class="arrow">↗</span></a></div>
-<div class="reveal"><div class="story-photo"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85" loading="lazy" decoding="async" alt="Gym training environment"></div><div class="quote" style="margin-top:25px">“The trainers are knowledgeable and supportive, the facility is top-notch, and the atmosphere is <span>motivating.</span>”</div><div class="quote-by">— Member feedback featured on Alpha Fit's website</div></div>
+<div class="reveal"><div class="story-photo"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85" loading="lazy" decoding="async" alt="Illustrative stock photo of a gym training environment"></div><div class="quote" style="margin-top:25px">“The trainers are knowledgeable and supportive, the facility is top-notch, and the atmosphere is <span>motivating.</span>”</div><div class="quote-by">— Member feedback featured on Alpha Fit's website</div></div>
 </div></section>
+<section id="gallery"><div class="wrap"><div class="section-head"><div><div class="eyebrow">A look at training</div><h2>THE GYM<br><em>IN MOTION.</em></h2><p class="section-intro">These are illustrative stock fitness photographs, not confirmed pictures of Alpha Fit. Replace them with gym-approved photos when available.</p></div></div><div class="gallery-grid" id="galleryGrid" aria-label="Illustrative fitness photo gallery"></div></div></section>
+<section class="programs" id="reviews"><div class="wrap"><div class="eyebrow">Member feedback</div><h2>REAL VOICES.<br><em>REAL PROGRESS.</em></h2><div class="reviews-note"><strong>Google reviews not connected</strong>No Google Business listing or review URL was provided. The member feedback elsewhere on this page is reproduced from the supplied prebuilt website; no Google rating or additional reviews have been added.</div></div></section>
 <div class="cta"><div class="wrap cta-inner"><div><div class="eyebrow">Your strongest self is waiting</div><h2>READY TO GET<br><em style="color:var(--lime)">STARTED?</em></h2><p>Talk to our team and find the right way to begin.</p></div><a class="btn" data-whatsapp data-message="Hi Alpha Fit, I'd like to know more about joining." href="https://wa.me/919527954803?text=Hi%20Alpha%20Fit%2C%20I%27d%20like%20to%20know%20more%20about%20joining." target="_blank" rel="noopener noreferrer">Chat on WhatsApp <span class="arrow">↗</span></a></div></div>
 <section class="contact" id="contact"><div class="wrap contact-grid">
 <div class="reveal"><div class="eyebrow">Let's talk fitness</div><h2>MAKE YOUR<br><em>MOVE.</em></h2><p class="section-intro">Have questions about membership, training programmes or personal coaching? Reach out — we'd love to help you get started.</p>
@@ -166,8 +185,10 @@ section{position:relative}
 </form>
 </div></section>
 </main>
-<footer><div class="wrap footer-row"><a class="brand" data-gym-brand href="#home">ALPHA<span>FIT</span><small>TRAIN BEYOND LIMITS</small></a><div class="footer-links"><a href="#about">About</a><a href="#programs">Training</a><a href="#membership">Membership</a><a href="#contact">Contact</a><a data-social="instagram" href="#contact" hidden>Instagram ↗</a></div><div class="copyright">© <span id="year"></span> Alpha Fit Nagpur</div></div></footer>
+<footer><div class="wrap footer-row"><a class="brand" data-gym-brand href="#home">ALPHA<span>FIT</span><small>TRAIN BEYOND LIMITS</small></a><div class="footer-links"><a href="#about">About</a><a href="#programs">Training</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a data-social="instagram" href="#contact" hidden>Instagram ↗</a></div><div class="copyright">© <span id="year"></span> Alpha Fit Nagpur</div></div></footer>
 <a class="float-wa" data-whatsapp data-message="Hi Alpha Fit, I'm interested in your gym." href="https://wa.me/919527954803?text=Hi%20Alpha%20Fit%2C%20I%27m%20interested%20in%20your%20gym." target="_blank" rel="noopener noreferrer">☏ &nbsp; WHATSAPP US</a>
+<a class="back-top" href="#home" aria-label="Back to top">↑</a>
+<div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Fitness photo viewer" hidden><div><button class="gallery-lightbox-close" type="button" aria-label="Close image viewer">Close ✕</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div></div>
 <script>
 const GYM_CONFIG = Object.freeze({
   name: "Alpha Fit",
@@ -199,7 +220,10 @@ const GYM_CONFIG = Object.freeze({
   galleryImages: [
     { src: "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1000&q=85", alt: "Illustrative athlete training photo" },
     { src: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80", alt: "Illustrative cardio workout photo" },
-    { src: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80", alt: "Illustrative strength training photo" }
+    { src: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80", alt: "Illustrative strength training photo" },
+    { src: "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80", alt: "Illustrative functional fitness photo" },
+    { src: "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80", alt: "Illustrative boxing training photo" },
+    { src: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80", alt: "Illustrative personal training photo" }
   ],
   canonicalUrl: "https://itsalphafitstudio.github.io/alpha-fit/"
 });
@@ -213,6 +237,8 @@ document.querySelectorAll("[data-gym-email]").forEach(link => {
 });
 document.querySelector("[data-gym-address]").textContent = GYM_CONFIG.address;
 document.querySelector("[data-gym-hours]").textContent = GYM_CONFIG.openingHours.join(" · ");
+document.querySelector('link[rel="canonical"]').href = GYM_CONFIG.canonicalUrl;
+document.querySelector('meta[property="og:url"]').content = GYM_CONFIG.canonicalUrl;
 document.querySelector("[data-maps-link]").href = GYM_CONFIG.googleMapsUrl;
 document.querySelector(".map-frame iframe").src = GYM_CONFIG.mapEmbedUrl;
 document.querySelectorAll("[data-whatsapp]").forEach(link => {
@@ -228,6 +254,43 @@ document.querySelectorAll("[data-social]").forEach(link => {
     link.hidden = false;
   }
 });
+const galleryGrid = document.getElementById("galleryGrid");
+const lightbox = document.getElementById("galleryLightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxCaption = document.getElementById("lightboxCaption");
+const lightboxClose = lightbox.querySelector(".gallery-lightbox-close");
+let galleryOpener = null;
+GYM_CONFIG.galleryImages.forEach(image => {
+  const button = document.createElement("button");
+  button.className = "gallery-card";
+  button.type = "button";
+  button.setAttribute("aria-label", `View illustrative photo: ${image.alt}`);
+  const img = document.createElement("img");
+  img.src = image.src;
+  img.alt = image.alt;
+  img.loading = "lazy";
+  img.decoding = "async";
+  button.append(img);
+  button.addEventListener("click", () => {
+    galleryOpener = button;
+    lightboxImage.src = image.src;
+    lightboxImage.alt = image.alt;
+    lightboxCaption.textContent = image.alt;
+    lightbox.hidden = false;
+    lightboxClose.focus();
+  });
+  galleryGrid.append(button);
+});
+const closeLightbox = () => {
+  lightbox.hidden = true;
+  lightboxImage.removeAttribute("src");
+  if (galleryOpener) galleryOpener.focus();
+};
+lightboxClose.addEventListener("click", closeLightbox);
+lightbox.addEventListener("click", event => { if (event.target === lightbox) closeLightbox(); });
+document.addEventListener("keydown", event => { if (event.key === "Escape" && !lightbox.hidden) closeLightbox(); });
+const backTop = document.querySelector(".back-top");
+window.addEventListener("scroll", () => backTop.classList.toggle("visible", window.scrollY > 500), {passive:true});
 const header=document.getElementById('header');window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>20));
 const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');menu.setAttribute('aria-controls','navlinks');menu.setAttribute('aria-expanded','false');menu.addEventListener('click',()=>{const isOpen=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(isOpen));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
