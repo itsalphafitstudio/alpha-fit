@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-accent="lime">
+<html lang="en" data-accent="orange">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#08090b">
-<link rel="icon" type="image/png" href="./alpha-fit-mark-lime.png">
+<link rel="icon" type="image/png" href="./alpha-fit-mark-white.png">
 <meta name="description" content="Alpha Fit Nagpur — premium training, expert coaching and a stronger you. Explore training programmes and enquire about membership.">
 <link rel="canonical" href="https://itsalphafitstudio.github.io/alpha-fit/">
 <meta property="og:type" content="website">
@@ -111,23 +111,15 @@ section{position:relative}
 @media(min-width:851px) and (max-width:1050px){.navlinks{display:none;position:absolute;top:78px;left:0;width:100%;padding:25px;background:#111710;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}}
 @media(max-width:850px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.back-top{left:12px;bottom:12px}}
 @media(max-width:560px){.gallery-grid{grid-template-columns:1fr}}
-:root{--bg:#08090b;--panel:#121317;--panel2:#1b1d22;--accent:#c7f464;--accent-rgb:199,244,100;--accent-ink:#536f1b;--lime:var(--accent);--lime2:#b4e456;--white:#f4f4f6;--muted:#a7a9b0;--line:rgba(255,255,255,.13)}
-:root[data-accent="orange"]{--accent:#ff6b35;--accent-rgb:255,107,53;--accent-ink:#a83312;--lime2:#ef5926}
+:root{--bg:#08090b;--panel:#121317;--panel2:#1b1d22;--accent:#ff6b35;--accent-rgb:255,107,53;--accent-ink:#a83312;--lime:var(--accent);--lime2:#ef5926;--white:#f4f4f6;--muted:#a7a9b0;--line:rgba(255,255,255,.13)}
 body{background:var(--bg)}
 header{background:rgba(8,9,11,.86)}
 header.scrolled{background:rgba(8,9,11,.92)}
 header .wrap{width:min(1320px,calc(100% - 44px))}
 .navlinks{background:#101115;gap:16px}
 .navlinks a:hover{color:var(--accent)}
-.theme-toggle{display:inline-flex;align-items:center;gap:8px;padding:7px 9px;border:1px solid var(--line);background:#15171c;color:var(--white);cursor:pointer;transition:border-color .2s,transform .2s}
-.theme-toggle:hover,.theme-toggle:focus-visible{border-color:var(--accent);transform:translateY(-1px)}
-.theme-toggle-swatch{width:12px;height:12px;flex:none;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(var(--accent-rgb),.12)}
-.theme-toggle-label{display:flex;flex-direction:column;align-items:flex-start;gap:3px;line-height:1}
-.theme-toggle-label small{font-size:7px;font-weight:800;letter-spacing:1.2px;color:var(--muted);text-transform:uppercase}
-.theme-toggle-label strong{font-size:9px;font-weight:800;color:var(--white);letter-spacing:.2px;text-transform:none;white-space:nowrap}
-.theme-toggle-switch{font-size:16px;line-height:1;color:var(--accent)}
 .brand{display:flex;align-items:center;gap:12px;font-size:0;letter-spacing:0}
-.brand-mark{display:block;width:68px;height:68px;object-fit:contain;background:#050505;border:1px solid rgba(255,255,255,.15);border-radius:4px}
+.brand-mark{display:block;width:68px;height:68px;object-fit:contain}
 .brand-tagline{font:700 8px var(--body);letter-spacing:3px;color:#c3c4ca}
 .footer-row .brand-mark{width:82px;height:82px}
 .hero{background:#101115}
@@ -169,7 +161,6 @@ footer,.preloader{background:#050608}
 @keyframes waBreatheAccent{0%,100%{box-shadow:0 8px 30px #0008,0 0 0 0 rgba(var(--accent-rgb),.22)}50%{box-shadow:0 8px 30px #0008,0 0 0 10px rgba(var(--accent-rgb),0)}}
 .float-wa{animation-name:waBreatheAccent}
 @media(max-width:560px){.brand-mark{width:58px;height:58px}.footer-row .brand-mark{width:72px;height:72px}.brand-tagline{font-size:7px;letter-spacing:2px}}
-@media(max-width:850px){.theme-toggle{width:100%;justify-content:flex-start;padding:12px}.theme-toggle-label strong{font-size:11px}}
 @media(min-width:851px) and (max-width:1250px){.navlinks{display:none;position:absolute;top:78px;left:0;width:100%;padding:25px;background:#101115;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line);z-index:60}.navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}}
 @media(max-width:560px){header .wrap{width:calc(100% - 32px)}}
 .brand-mark,.preloader-logo{border:0;border-radius:0;background:transparent}
@@ -225,14 +216,14 @@ footer,.preloader{background:#050608}
 <body class="is-loading">
 <div class="preloader" id="preloader" aria-label="Loading Alpha Fit">
   <div class="preloader-inner">
-    <img class="preloader-logo" data-mark src="./alpha-fit-mark-lime.png" alt="Alpha Fit emblem" width="112" height="112">
+    <img class="preloader-logo" src="./alpha-fit-mark-white.png" alt="Alpha Fit emblem" width="112" height="112">
     <div class="preloader-sub">TRAIN BEYOND LIMITS</div>
     <div class="preloader-line"></div>
   </div>
 </div>
 <header id="header"><div class="wrap nav">
-<a class="brand" data-gym-brand href="#home"><img class="brand-mark" data-logo src="./alpha-fit-logo-lime-cutout.png" alt="Alpha Fit logo" width="68" height="68"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a>
-<nav class="navlinks" id="navlinks"><a href="#about">Our story</a><a href="#programs">Training</a><a href="#facilities">Facilities</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to performance orange accent" aria-pressed="false"><span class="theme-toggle-swatch" aria-hidden="true"></span><span class="theme-toggle-label"><small>Accent colour</small><strong id="themeToggleLabel">Electric Lime</strong></span><span class="theme-toggle-switch" aria-hidden="true">↔</span></button></nav>
+<a class="brand" data-gym-brand href="#home"><img class="brand-mark" src="./alpha-fit-logo-white-cutout.png" alt="Alpha Fit logo" width="68" height="68"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a>
+<nav class="navlinks" id="navlinks"><a href="#about">Our story</a><a href="#programs">Training</a><a href="#facilities">Facilities</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
 <a class="btn" href="#contact">Start your journey <span class="arrow">↗</span></a><button class="menu" id="menu" aria-label="Toggle menu">☰</button>
 </div></header>
 <main>
@@ -305,7 +296,7 @@ footer,.preloader{background:#050608}
 </form>
 </div></section>
 </main>
-<footer><div class="wrap footer-row"><a class="brand" data-gym-brand href="#home"><img class="brand-mark" data-logo src="./alpha-fit-logo-lime-cutout.png" alt="Alpha Fit logo" width="82" height="82"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a><div class="footer-links"><a href="#about">About</a><a href="#programs">Training</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#personal-training">PT packages</a><a href="#transformations">Transformation</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a data-social="instagram" href="#contact" hidden>Instagram ↗</a></div><div class="copyright">© <span id="year"></span> Alpha Fit Nagpur</div></div></footer>
+<footer><div class="wrap footer-row"><a class="brand" data-gym-brand href="#home"><img class="brand-mark" src="./alpha-fit-logo-white-cutout.png" alt="Alpha Fit logo" width="82" height="82"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a><div class="footer-links"><a href="#about">About</a><a href="#programs">Training</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#personal-training">PT packages</a><a href="#transformations">Transformation</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a data-social="instagram" href="#contact" hidden>Instagram ↗</a></div><div class="copyright">© <span id="year"></span> Alpha Fit Nagpur</div></div></footer>
 <a class="float-wa" data-whatsapp data-message="Hi Alpha Fit, I'm interested in your gym." href="https://wa.me/919527954803" target="_blank" rel="noopener noreferrer" aria-label="Chat with Alpha Fit on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.25a9.72 9.72 0 0 0-8.37 14.66L2.3 21.7l4.91-1.29A9.74 9.74 0 1 0 12 2.25Zm0 17.7a7.9 7.9 0 0 1-4.03-1.1l-.29-.17-2.91.77.78-2.84-.19-.3A7.94 7.94 0 1 1 12 19.95Zm4.36-5.95c-.24-.12-1.43-.71-1.65-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.02-.37.1-.49.1-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.83-.84 2.02s.86 2.34.98 2.5c.12.16 1.69 2.58 4.09 3.62.57.25 1.01.4 1.35.51.57.18 1.09.16 1.5.1.46-.07 1.43-.59 1.63-1.15.2-.56.2-1.04.14-1.15-.06-.1-.22-.16-.46-.28Z"/></svg><span class="sr-only">WhatsApp</span></a>
 <a class="back-top" href="#home" aria-label="Back to top">↑</a>
 <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Fitness photo viewer" hidden><div><button class="gallery-lightbox-close" type="button" aria-label="Close image viewer">Close ✕</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div></div>
@@ -313,14 +304,8 @@ footer,.preloader{background:#050608}
 const GYM_CONFIG = Object.freeze({
   name: "Alpha Fit",
   tagline: "Train Beyond Limits",
-  logo: {
-    lime: "./alpha-fit-logo-lime-cutout.png",
-    orange: "./alpha-fit-logo-orange-cutout.png"
-  },
-  mark: {
-    lime: "./alpha-fit-mark-lime.png",
-    orange: "./alpha-fit-mark-orange.png"
-  },
+  logo: "./alpha-fit-logo-white-cutout.png",
+  mark: "./alpha-fit-mark-white.png",
   phone: "+919527954803",
   phoneDisplay: "+91 95279 54803",
   whatsapp: "919527954803",
@@ -406,22 +391,6 @@ const GYM_CONFIG = Object.freeze({
     { src: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80", alt: "Illustrative personal training photo", title: "Illustrative personal training" }
   ],
   canonicalUrl: "https://itsalphafitstudio.github.io/alpha-fit/"
-});
-const themeToggle = document.getElementById("themeToggle");
-const setAccentTheme = theme => {
-  const accent = theme === "orange" ? "orange" : "lime";
-  const isOrange = accent === "orange";
-  document.documentElement.dataset.accent = accent;
-  document.querySelectorAll("[data-logo]").forEach(image => { image.src = GYM_CONFIG.logo[accent]; });
-  document.querySelectorAll("[data-mark]").forEach(image => { image.src = GYM_CONFIG.mark[accent]; });
-  document.querySelector('link[rel="icon"]').href = GYM_CONFIG.mark[accent];
-  themeToggle.setAttribute("aria-pressed", String(isOrange));
-  themeToggle.setAttribute("aria-label", `Switch to ${isOrange ? "electric lime" : "performance orange"} accent`);
-  document.getElementById("themeToggleLabel").textContent = isOrange ? "Performance Orange" : "Electric Lime";
-};
-setAccentTheme("lime");
-themeToggle.addEventListener("click", () => {
-  setAccentTheme(document.documentElement.dataset.accent === "orange" ? "lime" : "orange");
 });
 document.querySelectorAll("[data-gym-phone]").forEach(link => {
   link.href = `tel:${GYM_CONFIG.phone}`;
