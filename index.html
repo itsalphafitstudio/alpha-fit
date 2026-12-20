@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#111311">
+<meta name="theme-color" content="#08090b">
+<link rel="icon" type="image/png" href="./alpha-fit-logo.png">
 <meta name="description" content="Alpha Fit Nagpur — premium training, expert coaching and a stronger you. Explore training programmes and enquire about membership.">
 <link rel="canonical" href="https://itsalphafitstudio.github.io/alpha-fit/">
 <meta property="og:type" content="website">
@@ -110,19 +111,65 @@ section{position:relative}
 @media(min-width:851px) and (max-width:1050px){.navlinks{display:none;position:absolute;top:78px;left:0;width:100%;padding:25px;background:#111710;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}}
 @media(max-width:850px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.back-top{left:12px;bottom:12px}}
 @media(max-width:560px){.gallery-grid{grid-template-columns:1fr}}
+:root{--bg:#08090b;--panel:#121317;--panel2:#1b1d22;--lime:#f4f4f6;--lime2:#d4d5da;--white:#f4f4f6;--muted:#a7a9b0;--line:rgba(255,255,255,.13)}
+body{background:var(--bg)}
+header{background:rgba(8,9,11,.86)}
+header.scrolled{background:rgba(8,9,11,.92)}
+.brand{display:flex;align-items:center;gap:12px;font-size:0;letter-spacing:0}
+.brand-mark{display:block;width:68px;height:68px;object-fit:contain;background:#050505;border:1px solid rgba(255,255,255,.15);border-radius:4px}
+.brand-tagline{font:700 8px var(--body);letter-spacing:3px;color:#c3c4ca}
+.footer-row .brand-mark{width:82px;height:82px}
+.hero{background:#101115}
+.hero:after{border-color:rgba(255,255,255,.15);box-shadow:0 0 0 50px rgba(255,255,255,.025),0 0 0 100px rgba(255,255,255,.015)}
+.programs,.contact{background:#111216}
+.program{background:#1c1e23}
+.program:after{background:linear-gradient(0deg,rgba(8,9,11,.98),rgba(8,9,11,.05) 90%)}
+.program:before{background:radial-gradient(circle at 50% 100%,rgba(255,255,255,.13),transparent 55%)}
+.amenity-row .ico{background:#202228}
+.membership{background:#ededf0;color:#101115}
+.membership .eyebrow{color:#4b4d55}
+.membership .eyebrow:before{background:#4b4d55}
+.membership h2 em{color:#565860}
+.membership .section-intro{color:#555760}
+.plan{background:#fafafd}
+.plan.featured{background:#111216;color:#fff}
+.plan .tag{color:#555760}
+.plan.featured .tag{color:#f4f4f6}
+.plan p{color:#5d5e66}
+.plan.featured p{color:#b4b5bc}
+.plan li:before{color:#555760}
+.plan:not(.featured) .btn{background:#111216;color:#fff;border-color:#111216}
+.plan:not(.featured) .btn:hover{background:transparent;color:#111216}
+.story-photo:before{background:#f4f4f6;color:#111216}
+.contact-form{background:#1c1e23}
+.field input,.field textarea,.field select{background:#111216}
+footer,.preloader{background:#050608}
+.preloader-sub{color:#a7a9b0}
+.preloader-line{background:#282a30}
+.program .num,.contact-item .ico{color:var(--lime)}
+.float-wa{background:#f4f4f6;color:#101115}
+.back-top{background:#1b1d22}
+.profile-note,.reviews-note{background:#121317}
+.gallery-lightbox{background:rgba(5,6,8,.96)}
+.map-frame iframe{filter:grayscale(1) contrast(.92)}
+.membership-note{font-size:10px;color:#555760;margin-top:22px;line-height:1.6}
+.preloader-logo{display:block;width:112px;height:112px;margin:0 auto 18px;object-fit:contain;border:1px solid rgba(255,255,255,.12);border-radius:5px}
+@keyframes waBreatheMono{0%,100%{box-shadow:0 8px 30px #0008,0 0 0 0 rgba(255,255,255,.2)}50%{box-shadow:0 8px 30px #0008,0 0 0 10px rgba(255,255,255,0)}}
+.float-wa{animation-name:waBreatheMono}
+@media(max-width:560px){.brand-mark{width:58px;height:58px}.footer-row .brand-mark{width:72px;height:72px}.brand-tagline{font-size:7px;letter-spacing:2px}}
 
 </style>
 </head>
 <body class="is-loading">
 <div class="preloader" id="preloader" aria-label="Loading Alpha Fit">
   <div class="preloader-inner">
-    <div class="preloader-mark">ALPHA<span>FIT</span></div>
+    <img class="preloader-logo" src="./alpha-fit-logo.png" alt="Alpha Fit logo" width="112" height="112">
     <div class="preloader-sub">TRAIN BEYOND LIMITS</div>
     <div class="preloader-line"></div>
   </div>
 </div>
 <header id="header"><div class="wrap nav">
-<a class="brand" data-gym-brand href="#home">ALPHA<span>FIT</span><small>TRAIN BEYOND LIMITS</small></a>
+<a class="brand" data-gym-brand href="#home"><img class="brand-mark" data-logo src="./alpha-fit-logo.png" alt="Alpha Fit logo" width="68" height="68"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a>
 <nav class="navlinks" id="navlinks"><a href="#about">Our story</a><a href="#programs">Training</a><a href="#facilities">Facilities</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
 <a class="btn" href="#contact">Start your journey <span class="arrow">↗</span></a><button class="menu" id="menu" aria-label="Toggle menu">☰</button>
 </div></header>
@@ -164,7 +211,7 @@ section{position:relative}
 <div class="plan"><span class="tag">THE STARTING POINT</span><h3>Gym Access</h3><p>Build your routine with access to the gym and its training facilities.</p><ul><li>Strength & cardio training</li><li>Access to gym equipment</li><li>Trainer guidance</li></ul><a class="btn" href="#contact" data-plan="Gym Access">Enquire now <span class="arrow">↗</span></a></div>
 <div class="plan featured"><span class="tag">PERSONALISED PROGRESS</span><h3>Personal Training</h3><p>Get focused attention and a training approach shaped around your goals.</p><ul><li>One-to-one coaching enquiry</li><li>Goal-based training guidance</li><li>Technique & form support</li></ul><a class="btn" href="#contact" data-plan="Personal Training">Enquire now <span class="arrow">↗</span></a></div>
 <div class="plan"><span class="tag">FUEL YOUR GOALS</span><h3>Nutrition Plan</h3><p>Pair your training with nutrition guidance to support sustainable progress.</p><ul><li>Personalised diet plan enquiry</li><li>Weight goal support</li><li>Recovery & performance focus</li></ul><a class="btn" href="#contact" data-plan="Nutrition Plan">Enquire now <span class="arrow">↗</span></a></div>
-</div><p style="font-size:10px;color:#46543a;margin-top:22px">Membership durations, inclusions and fees are confirmed directly by Alpha Fit. Contact the team for current offers and availability.</p>
+</div><p class="membership-note">Membership durations, inclusions and fees are confirmed directly by Alpha Fit. Contact the team for current offers and availability.</p>
 </div></section>
 <section><div class="wrap story">
 <div class="reveal"><div class="eyebrow">The Alpha Fit mindset</div><h2>PROGRESS IS<br><em>PERSONAL.</em></h2><p class="section-intro">Every fitness journey starts somewhere. What matters is having the right support, a plan you can follow and a place that makes you want to come back.</p><a class="btn ghost" href="#contact">Take the first step <span class="arrow">↗</span></a></div>
@@ -185,7 +232,7 @@ section{position:relative}
 </form>
 </div></section>
 </main>
-<footer><div class="wrap footer-row"><a class="brand" data-gym-brand href="#home">ALPHA<span>FIT</span><small>TRAIN BEYOND LIMITS</small></a><div class="footer-links"><a href="#about">About</a><a href="#programs">Training</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a data-social="instagram" href="#contact" hidden>Instagram ↗</a></div><div class="copyright">© <span id="year"></span> Alpha Fit Nagpur</div></div></footer>
+<footer><div class="wrap footer-row"><a class="brand" data-gym-brand href="#home"><img class="brand-mark" data-logo src="./alpha-fit-logo.png" alt="Alpha Fit logo" width="82" height="82"><span class="brand-tagline">TRAIN BEYOND LIMITS</span></a><div class="footer-links"><a href="#about">About</a><a href="#programs">Training</a><a href="#coaches">Coaches</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a data-social="instagram" href="#contact" hidden>Instagram ↗</a></div><div class="copyright">© <span id="year"></span> Alpha Fit Nagpur</div></div></footer>
 <a class="float-wa" data-whatsapp data-message="Hi Alpha Fit, I'm interested in your gym." href="https://wa.me/919527954803?text=Hi%20Alpha%20Fit%2C%20I%27m%20interested%20in%20your%20gym." target="_blank" rel="noopener noreferrer">☏ &nbsp; WHATSAPP US</a>
 <a class="back-top" href="#home" aria-label="Back to top">↑</a>
 <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Fitness photo viewer" hidden><div><button class="gallery-lightbox-close" type="button" aria-label="Close image viewer">Close ✕</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div></div>
@@ -193,6 +240,7 @@ section{position:relative}
 const GYM_CONFIG = Object.freeze({
   name: "Alpha Fit",
   tagline: "Train Beyond Limits",
+  logo: "./alpha-fit-logo.png",
   phone: "+919527954803",
   phoneDisplay: "+91 95279 54803",
   whatsapp: "919527954803",
@@ -227,6 +275,7 @@ const GYM_CONFIG = Object.freeze({
   ],
   canonicalUrl: "https://itsalphafitstudio.github.io/alpha-fit/"
 });
+document.querySelectorAll("[data-logo]").forEach(image => { image.src = GYM_CONFIG.logo; });
 document.querySelectorAll("[data-gym-phone]").forEach(link => {
   link.href = `tel:${GYM_CONFIG.phone}`;
   link.textContent = GYM_CONFIG.phoneDisplay;
